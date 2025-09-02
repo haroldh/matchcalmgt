@@ -1,0 +1,22 @@
+{
+  "name": "match_management_calendars",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "rollup -c",
+    "push": "npm run build && clasp push",
+    "watch": "rollup -c -w"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@rollup/plugin-typescript": "^12.1.4",
+    "@types/google-apps-script": "^2.0.0",
+    "rollup": "^4.50.0",
+    "typescript": "^5.9.2"
+  }
+}
